@@ -1,6 +1,6 @@
 ### Execute command
 
-```json
+```
 {
   cmd: 'execute',
   data: {
