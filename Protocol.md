@@ -1,5 +1,7 @@
 ### Execute command
 
+#### Request
+
 ```
 {
   cmd: 'execute',
@@ -13,4 +15,14 @@
 
 - **name**: Section name
 - **lines**: Section content
+- **execute**: Execute this section
 
+#### Response
+
+```
+{
+  status: "Done" | string;
+}
+```
+
+- **status**: "Done" if success or the error message in case of an error
