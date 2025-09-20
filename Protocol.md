@@ -5,7 +5,8 @@
   cmd: 'execute',
   data: {
     name: string,
-    lines: [string]
+    lines: [string],
+    execute: boolean
   }
 }
 ```
