@@ -26,3 +26,6 @@
 ```
 
 - **status**: "Done" if success or the error message in case of an error
+
+> [!IMPORTANT]  
+> The json encoded string must end with a newline `\n`
