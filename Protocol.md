@@ -10,3 +10,6 @@
 }
 ```
 
+- **name**: Section name
+- **lines**: Section content
+
